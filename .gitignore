@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+outputs/
+paper_figures/
+.vscode/
+.DS_Store
+Thumbs.db
